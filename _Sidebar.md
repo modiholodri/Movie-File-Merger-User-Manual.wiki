@@ -2,7 +2,7 @@
 
 ##### :house: [MFM UM Wiki Home](Home)
 - :house: [MFM Wiki Home](https://github.com/Modi777/Movie-File-Merger/wiki)
-- :house: [Collection Organization](https://github.com/Modi777/How-to-Organize-Videos-on-Your-Hard-Disks/wiki)
+- :house: [HtOVoYDH Wiki](https://github.com/Modi777/How-to-Organize-Videos-on-Your-Hard-Disks/wiki)
 
 ##### :book: Available on GitBook
 - :book: [Movie File Merger User Manual](http://modi777.gitbooks.io/movie-file-merger-user-manual/)
