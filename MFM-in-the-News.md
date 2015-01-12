@@ -3,6 +3,8 @@
 Germany/English 
 [ghacks.net](http://www.ghacks.net/2015/01/05/merge-video-collections-with-movie-file-merger)
 
+[2015newyear.org](http://2015newyear.org/tag/merge-video-collections-with-movie-file-merger)
+
 Egyptian 
 [aitnews.com](http://aitnews.com/2015/01/06/برنامج-مجاني-لنسخ،-تصنيف-وأرشفة-الفيد/ ) 
 [sharkiatoday.com](http://www.sharkiatoday.com/news/320585)
